@@ -1,26 +1,52 @@
-## Hi, i'm Bayel
-### Front-End developer and future Full-Stack developer
 
-### Skills
-![JavaScript](https://img.shields.io/badge/-JavaScript-090909?style=for-the-badge&logo=JavaScript&logoColor=E9D54D)
-![TypeScript](https://img.shields.io/badge/-TypeScript-090909?style=for-the-badge&logo=TypeScript&logoColor=007ACC)
-![React](https://img.shields.io/badge/-React-090909?style=for-the-badge&logo=React&logoColor=149eca)
-![Redux](https://img.shields.io/badge/-Redux-090909?style=for-the-badge&logo=Redux&logoColor=764abc)
+# Hi, I'm Bayel
 
-![Express](https://img.shields.io/badge/-Express-090909?style=for-the-badge&logo=Express&logoColor=5a5a5a)
-![Jquery](https://img.shields.io/badge/-Jquery-090909?style=for-the-badge&logo=Jquery&logoColor=0863a2)
-![HTML](https://img.shields.io/badge/-HTML-090909?style=for-the-badge&logo=HTML&logoColor=d84924)
-![CSS](https://img.shields.io/badge/-CSS-090909?style=for-the-badge&logo=CSS&logoColor=254bdd)
-![Sass](https://img.shields.io/badge/-Sass-090909?style=for-the-badge&logo=Sass&logoColor=cd6799)
+**Frontend Developer · React · TypeScript · Next.js**
 
-### Socials:
-[![Telegram](https://img.shields.io/badge/-Telegram-090909?style=for-the-badge&logo=telegram&logoColor=27A0D9)](https://t.me/undef1ned1)
-[![Instagram](https://img.shields.io/badge/-Instagram-090909?style=for-the-badge&logo=instagram&logoColor=B4068E)](https://www.instagram.com/undef1ned7/)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-090909?style=for-the-badge&logo=linkedin&logoColor=007BB6)](https://www.linkedin.com/in/%D0%B1%D0%B0%D0%B9%D1%8D%D0%BB-%D0%BC%D1%8B%D0%B9%D0%B7%D0%B0%D0%BC%D0%B1%D0%B5%D0%BA%D0%BE%D0%B2-27532b277/)
+I build scalable web applications, complex business
+interfaces, and maintainable frontend architectures.
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=undef1ned7&show_icons=true&count_private=true&theme=github&hide_border=true&bg_color=00000000&hide=issues,contribs&locale=en" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=undef1ned7&show_icons=true&count_private=true&theme=github&hide_border=true&bg_color=00000000&locale=en&layout=compact" width="49%" />
-</p>
+Based in Kyrgyzstan. Open to remote opportunities.
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=undef1ned7&theme=transparent&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+## Professional Experience
+
+- Built 5 ERP modules from scratch at NurCRM.
+- Developed 100+ application screens and 300+ React components.
+- Implemented route-level code splitting and bundle optimization.
+- Integrated payment systems, fiscal services, and POS hardware.
+- Led a team of 15 developers across 4 frontend projects.
+
+## Tech Stack
+
+### Frontend
+
+[![Frontend](https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,html,css,sass)](https://skillicons.dev)
+
+### Backend
+
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://skillicons.dev)
+
+### Tools
+
+[![Tools](https://skillicons.dev/icons?i=git,github,figma,vscode)](https://skillicons.dev)
+
+### Architecture & Other Skills
+
+- Feature-Sliced Design (FSD)
+- Redux Toolkit & Zustand
+- REST API Integration
+- Performance Optimization
+- Responsive Web Development
+- Team Leadership
+
+## Selected Commercial Projects
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [NurCRM](https://nurcrm.kg) | Multi-module ERP platform | React, TypeScript, Redux Toolkit |
+| [NarMedical](https://narmedical.kg/ru) | Healthcare website | Next.js, TypeScript, FSD |
+
+## Contact
+
+- Telegram: [@undef1ned1](https://t.me/undef1ned1)
+- Email: [myizambekov.baiel9@gmail.com](mailto:myizambekov.baiel9@gmail.com)
